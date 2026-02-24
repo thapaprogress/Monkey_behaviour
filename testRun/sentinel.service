@@ -1,0 +1,14 @@
+[Unit]
+Description=Pi-Sentinel Monkey Deterrence AI
+After=network.target
+
+[Service]
+ExecStart=/bin/bash /home/progress/Desktop/testRun/run_pi.sh
+WorkingDirectory=/home/progress/Desktop/testRun
+StandardOutput=inherit
+StandardError=inherit
+Restart=always
+User=progress
+
+[Install]
+WantedBy=multi-user.target

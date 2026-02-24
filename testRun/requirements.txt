@@ -1,0 +1,9 @@
+numpy
+opencv-python-headless
+streamlit
+pyyaml
+pandas
+plotly
+scipy
+ncnn
+slack_sdk

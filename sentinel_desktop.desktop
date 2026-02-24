@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Sentinel Monkey Deterrence
+Comment=Launch Sentinel Research Dashboard
+Exec=/home/pi/raspberry/start_sentinel.sh
+Icon=video-display
+Terminal=true
+Type=Application
+Categories=Development;Science;
+StartupNotify=true
+Path=/home/pi/raspberry

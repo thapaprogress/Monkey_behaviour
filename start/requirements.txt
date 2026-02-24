@@ -1,0 +1,14 @@
+streamlit
+ultralytics
+opencv-python-headless
+numpy
+pandas
+plotly
+pyyaml
+requests
+onnxruntime
+slack_sdk
+torch
+pypdf
+ncnn
+scipy

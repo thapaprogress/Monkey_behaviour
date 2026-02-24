@@ -1,0 +1,42 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Models & Large Weights (Recommended to use Git LFS or download separately)
+models/*.pt
+models/*.onnx
+models/*.bin
+models/*.param
+*.pt
+*.onnx
+*.json
+
+# Data & Logs
+evidence/
+logs/
+*.mp4
+*.avi
+*.mov
+*.jpg
+*.png
+*.pdf
+
+# Backups & Temp files
+*.zip
+*.tar.gz
+temp_video.mp4
+pdf_content.txt
+
+# Streamlit
+.streamlit/
+
+# OS specific
+.DS_Store
+Thumbs.db

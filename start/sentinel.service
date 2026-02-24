@@ -1,0 +1,20 @@
+[Unit]
+Description=Sentinel Monkey Deterrence System
+After=network.target graphical.target
+
+[Service]
+Type=simple
+User=CURRENT_USER
+WorkingDirectory=CURRENT_DIR
+ExecStart=CURRENT_DIR/start_sentinel.sh
+Restart=always
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+
+# Environment variables
+Environment="PATH=CURRENT_DIR/venv/bin:/usr/local/bin:/usr/bin:/bin"
+Environment="DISPLAY=:0"
+
+[Install]
+WantedBy=multi-user.target

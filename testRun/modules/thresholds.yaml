@@ -1,0 +1,22 @@
+# Behavior Probabilities Thresholds
+behavior_threshold: 0.4
+min_detection_conf: 0.5
+min_pose_conf: 0.5
+
+# HSMM Duration Parameters (in frames, assuming ~30fps)
+# Expected durations for each state
+durations:
+  Aggression: 15    # Short bursts (0.5s)
+  Feeding: 150      # Long (5s)
+  Grooming: 150     # Long (5s)
+  Transit: 60       # Medium (2s)
+  Vigilance: 30     # Medium-short (1s)
+
+# Risk Scoring Weights
+risk_weights:
+  w_A: 0.7   # Weight for Aggression probability
+  w_E: 0.3   # Weight for Pose Escalation score
+
+# Escalation Thresholds (0-1 scale)
+alert_threshold: 0.75
+sustained_duration_frames: 10  # frames risk must be above threshold to trigger alert
